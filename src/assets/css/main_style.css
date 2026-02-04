@@ -1,0 +1,43 @@
+.cursor-pointer { cursor: pointer; }
+.transition-all { transition: all 0.3s ease; }
+.hover-bg-white-10:hover { background-color: rgba(255, 255, 255, 0.1); }
+.btn-purple-light {
+    background-color: #5a32a315;
+    color: #5a32a3;
+    border: none;
+}
+.btn-purple-light:hover { background-color: #5a32a3; color: white; }
+
+.dropdown-item:active {
+    background-color: #5a32a3;
+}
+.hover-sidebar:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white !important;
+}
+
+/* Efek Transisi untuk SEMUA elemen interaktif */
+button, a, .btn, .card, input, select {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+/* Efek pencet tombol (Scale down dikit saat diklik) */
+.btn:active {
+  transform: scale(0.96) !important;
+}
+
+/* Scrollbar Modern */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
